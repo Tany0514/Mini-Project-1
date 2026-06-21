@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Me - Aditya</title>
+
+<style>
+
+body {
+
+margin: 0;
+
+font-family: Arial, sans-serif;
+
+text-align: center;
+
+background-color: #f8f8f8;
+
+.header {
+
+}
+
+background-color: #4CAF50;
+
+color: white;
+
+padding: 40px 20px;
+
+.header h1 {
+
+}
+
+margin: 0;
+
+.header p {
+
+margin-top: 10px;
+
+font-size: 16px;
+}
+
+.profile-pic {
+
+margin: 30px auto 20px;
+
+width: 150px;
+
+height: 200px;
+
+}
+
+17/170
+
+object-fit: cover;
+
+border-radius: 50%;
+
+.content-section {
+
+max-width: 700px;
+
+margin: 0 auto;
+
+padding: 0 20px;
+
+}
+
+h2 {
+
+margin-top: 20px;
+
+font-size: 22px;
+
+}
+
+p {
+
+}
+
+font-size: 16px;
+
+line-height: 1.5;
+
+.contact {
+margin-top: 20px;
+
+.contact a {
+
+color: #0000ee;
+
+text-decoration: none;
+
+19/170
+
+}
+
+.footer {
+
+background-color: #eaeaea;
+
+padding: 10px;
+
+margin-top: 40px;
+
+font-size: 14px;
+
+color: #555;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+<h1>Hello, I'm [Aditya]</h1>
+<p>Welcome to my personal webpage!</p>
+
+</div>
+
+<img src=" C:\Users\realme\OneDrive\Pictures\images.jpeg"
+
+alt="Profile Photo" class="profile-pic">
+
+<div class="content-section">
+
+<h2>About Me</h2>
+
+<p>
+
+Lam a passionate web developer and tech enthusiast with a
+<p>Welcome to my personal webpage!</p>
+
+:
+
+</div>
+
+<img src=" C:\Users\realme\OneDrive\Pictures\images.jpeg" alt="Profile Photo" class="profile-pic">
+
+20/170
+
+<div class="content-section">
+
+<h2>About Me</h2>
+
+<p>
+
+I am a passionate web developer and tech enthusiast with a love for building clean, user-friendly websites.
+
+I enjoy learning new technologies and working on creative projects that make a difference.
+
+</p>
+
+<div class="contact">
+
+<h2>Contact</h2>
+
+<p>Email: <a
+
+href="mailto:aditya@gmail.com">aditya@gmail.com</a></p>
+
+<p>GitHub: <a href="https://github.com/yourusername"
+
+target="_blank">github.com/yourusername</a></p>
+
+</div>
+</div>
+
+L
+
+<div class="footer">
+
+©2025 [aditya]. All rights reserved.
+
+</div>
+
+</body>
+
+</html>
